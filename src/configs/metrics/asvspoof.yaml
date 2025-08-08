@@ -1,0 +1,10 @@
+device: "auto"
+train:
+  - _target_: src.metrics.ExampleMetric
+    metric:
+      _target_: torchmetrics.classification.BinaryAccuracy
+    device: ${metrics.device}
+    name: "BinaryAccuracy"
+inference:
+  - _target_: src.metrics.eer.EERMetric
+    name: "EER"

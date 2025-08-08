@@ -1,0 +1,5 @@
+_target_: src.model.LCNN
+num_classes: 2
+dropout_p: 0.75
+freq_bins: 60
+time_bins: 600
